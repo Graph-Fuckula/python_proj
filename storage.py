@@ -1,7 +1,7 @@
 import json
 import os
 
-file_name = "ToDoList.json"
+file_name = "ToDoList.json" #Неизменное название файла
 
 
 class Task:

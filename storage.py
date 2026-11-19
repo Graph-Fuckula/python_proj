@@ -6,12 +6,13 @@ file_name = "ToDoList.json" #Неизменное название файла
 
 class Task:
 
-    def __init__(self, name, description, deadline, priority, status):
+    def __init__(self, name, description, deadline, priority, status, date):
         self.name = name
         self.description = description
         self.deadline = deadline
         self.priority = priority
         self.status = status
+        self.date = date
 
     def dict_convert(self):
         return {
@@ -20,6 +21,7 @@ class Task:
             "deadline": self.deadline,
             "priority": self.priority,
             "status": self.status,
+            "date": self.date,
         }
 
 
@@ -29,7 +31,7 @@ def save_file(task_list):
         task_dict = task.dict_convert()
         data.append(task_dict)
     with open(file_name, "w", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=4)
+        json.dump(data, file, ensure_ascii=False, indent=4, default=str)
 
 
 def load_task():
@@ -49,6 +51,7 @@ def load_task():
             deadline=item["deadline"],
             priority=item["priority"],
             status=item["status"],
+            date=item["date"]
         )
         task_list.append(task)
 

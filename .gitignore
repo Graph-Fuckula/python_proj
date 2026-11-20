@@ -1,0 +1,14 @@
+# Данные приложения
+ToDoList.json
+
+# Python кэш
+__pycache__/
+*.pyc
+
+# Папки сборки PyInstaller
+build/
+dist/
+*.spec
+
+# Системные файлы Mac
+.DS_Store

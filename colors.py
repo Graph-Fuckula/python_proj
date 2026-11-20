@@ -7,7 +7,3 @@ class Color:
   CYAN = "\033[36m"
   BOLD = "\033[1m"
   RESET = "\033[0m"
-
-
-print(f"Статус задачи: {Color.GREEN}Успешно{Color.RESET}")
-print(f"{Color.BOLD}{Color.RED}Внимание:{Color.RESET} проверьте настройки.")

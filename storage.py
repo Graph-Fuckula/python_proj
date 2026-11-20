@@ -1,20 +1,20 @@
 import json
 import os
 
-file_name = "ToDoList.json" #Неизменное название файла
+file_name = os.path.expanduser("~/ToDoList.json") 
 
 
-class Task:
+class Task: #Класс задачи
 
-    def __init__(self, name, description, deadline, priority, status, date):
-        self.name = name
+    def __init__(self, name, description, deadline, priority, status, date): #Метод с экземплярами объектов, init это конструктор
+        self.name = name #self. это ссылка на создаваемый объект
         self.description = description
         self.deadline = deadline
         self.priority = priority
         self.status = status
         self.date = date
 
-    def dict_convert(self):
+    def dict_convert(self): #Конвертирование в ключи
         return {
             "name": self.name,
             "description": self.description,
